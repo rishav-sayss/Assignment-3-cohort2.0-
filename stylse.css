@@ -1,0 +1,345 @@
+@font-face {
+    font-family: font1;
+    src: url(./Assests/sf-pro-text_regular.woff2);
+}
+@font-face {
+    font-family: font2;
+    src: url(./Assests/sf-pro-display_bold.woff2);
+}
+@font-face {
+    font-family: font3;
+    src: url(./Assests/sf-pro-text_regular\ \(1\).woff2);
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+}
+
+ 
+.nav{ 
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    color: rgb(8, 4, 4);
+    font-family: font1;
+    font-weight: 100;
+    padding: 20px;
+}
+
+.hero{
+    width: 100%;
+    height: 90%;
+    /* background-color: red; */
+    background-image: url(./Assests/hero_diwali_2025_endframe__kjxalx8t7ia2_large_2x.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.center{
+    padding-top: 300px;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+}
+.center h2{
+    font-size: 60px;
+    font-weight: 800px;
+    font-family: font2;
+}
+.center p{
+    font-size: 30px;
+    font-weight: 100px;
+    font-family: font3;
+}
+.center button{
+    /* text-decoration: none; */
+    width: 90px;
+     padding: 10px 20px;
+     border-radius: 20px;
+     border: 1px solid royalblue;
+     color: royalblue;
+     font-weight: 100;
+     font-size: 20px;
+     font-family: font3;    
+}
+.center button:hover{
+        background-color: royalblue;
+        color: white;
+}
+.img{
+    width: 100%;
+    height: 90%;
+    background-image: url(./Assests/hero_iphone_17_pro__bknyzxfk2agi_largetall_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    
+}
+.img h1{
+    font-size: 60px;
+    font-family: font2;
+}
+.img p{
+    font-family: "SF Pro Display","SF Pro Icons","Helvetica Neue","Helvetica","Arial",sans-serif;
+    font-size: 28px;
+    line-height: 1.14286;
+    font-weight: 400;
+    letter-spacing: .007em;
+    margin-top: 6px;
+}
+.btn{
+ display: flex;
+ align-items: center; 
+ gap: 10px;
+}
+.left-btn{    
+     padding: 10px 20px;
+     border-radius: 20px;
+     border: 1px solid #0077ED;
+     color: rgb(234, 236, 242);
+     font-weight: 100;
+     font-size: 20px;
+     font-family: font3; 
+     margin-top: 20px;
+     background-color: royalblue;
+     
+}
+.right-btn{    
+     padding: 10px 20px;
+     border-radius: 20px;
+     border: 1px solid #0077ED;
+     font-weight: 100;
+     font-size: 20px;
+     font-family: font3; 
+     margin-top: 20px;
+     background-color:transparent;
+     color: white;
+           
+}
+.right-btn:hover{
+    background-color: royalblue
+}
+.img2{
+    width: 100%;
+    height: 90%;
+    background-image: url(./Assests/hero_iphone_air__0gxyavihpiqu_largetall_2x.jpg);
+    background-size: cover;
+    background-position: center;   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+.img2 h1{
+    font-size: 60px;
+    font-family: font2;
+}
+.img2 p{
+    font-family: "SF Pro Display","SF Pro Icons","Helvetica Neue","Helvetica","Arial",sans-serif;
+    font-size: 28px;
+    line-height: 1.14286;
+    font-weight: 400;
+    letter-spacing: .007em;
+    margin-top: 10px;
+}
+.btn2{
+    margin-top: 20px;
+ display: flex;
+ align-items: center; 
+ gap: 10px;
+}
+#left-btn{    
+     padding: 10px 20px;
+     border-radius: 20px;
+     border: 1px solid #0077ED;
+     color: rgb(234, 236, 242);
+     font-weight: 100;
+     font-size: 20px;
+     font-family: font3; 
+     margin-top: 20px;
+     background-color: royalblue;
+     
+}
+#right-btn{    
+     padding: 10px 20px;
+     border-radius: 20px;
+     border: 1px solid #0077ED;
+     font-weight: 100;
+     font-size: 20px;
+     font-family: font3; 
+     margin-top: 20px;
+     background-color:transparent;
+      color: rgb(3, 5, 12);         
+}
+#right-btn:hover{
+    background-color: royalblue
+    
+}
+.img3{
+    width: 100%;
+    height: 100%;
+    background-image: url(./Assests/hero_iphone_17__c5vvimu9a20y_medium.jpg);
+    background-size: cover;
+    background-position: center;   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+     
+}
+.img3 h1{
+     padding-top: 20px;
+    font-size: 60px;
+    font-family: font2;
+}
+.img3 p{
+    font-family: "SF Pro Display","SF Pro Icons","Helvetica Neue","Helvetica","Arial",sans-serif;
+    font-size: 28px;
+    line-height: 1.14286;
+    font-weight: 400;
+    letter-spacing: .007em;
+    margin-top: 10px;
+}
+.btn3{
+margin-top: 20px;
+ display: flex;
+ align-items: center; 
+ gap: 10px;
+}
+
+.page4{
+   width: 100%;
+   height: 100%; 
+   display: flex;
+   justify-content: space-around;
+   padding: 20px;
+   gap: 20px;
+    
+}
+ 
+.left-container{
+    background-image: url(./Assests/promo_apple_watch_series_11__b63hxviqvonm_medium.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 50%;
+    height: 100%; 
+    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    gap: 20px;
+}
+.left-container p{
+    font-family: font3;
+    font-size: 15px;
+    font-weight: 600;
+}
+ 
+ 
+ 
+.right-container{
+     background-image: url(./Assests/promo_airpodspro_3__f6xmza7bglei_medium.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 50%;
+    height: 100%; 
+    background-color: blue;
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 80px;
+    gap: 20px;
+}
+.right-container h1{
+       font-family: font1;
+    font-size: 25px;
+    font-weight: 600;
+}
+.right-container p{
+       font-family: font3;
+    font-size: 25px;
+    font-weight: 00;
+}
+.page5{
+   width: 100%;
+   height: 100%; 
+   display: flex;
+   justify-content: space-around;
+   padding: 20px;
+   gap: 20px;
+    
+}
+ 
+#left-container{
+    background-image: url(./Assests/promo_apple_watch_ultra3__bwvslhbxx99e_large_2x.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 50%;
+    height: 100%; 
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 30px;
+    gap: 20px;
+}
+#btn2{
+ display: flex;
+ gap: 10px;
+}
+#rightbtn{
+    padding: 10px 20px;
+     border-radius: 20px;
+     border: 1px solid #0077ED;
+     font-weight: 100;
+     font-size: 20px;
+     font-family: font3; 
+     margin-top: 20px;
+     background-color:transparent;
+      color: rgb(239, 241, 251); 
+}
+#rightbtn:hover{
+    background-color: royalblue;
+}
+#left-container p{
+    font-family: font3;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+}
+ 
+ 
+ 
+#right-container{
+     background-image: url(./Assests/promo_iphone_tradein__bugw15ka691e_medium.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 50%;
+    height: 100%; 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 40px;
+    gap: 20px;
+}
+
+#right-container p{
+    font-family: font2;
+    font-size: 15px;
+    font-weight: 600;
+
+}
